@@ -1,0 +1,1060 @@
+pH,Temprature,Taste,Odor,Fat,Turbidity,Colour,Grade
+6.6,35,Optimo,No optimo,Optimo,No optimo,254,high
+6.6,36,No optimo,Optimo,No optimo,Optimo,253,high
+8.5,70,Optimo,Optimo,Optimo,Optimo,246,low
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.6,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.8,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.5,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.6,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.4,45,No optimo,Optimo,No optimo,No optimo,240,medium
+6.5,40,No optimo,Optimo,No optimo,Optimo,250,low
+6.8,42,Optimo,Optimo,Optimo,Optimo,255,high
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+8.6,55,No optimo,Optimo,No optimo,No optimo,255,low
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.6,38,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,55,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+8.6,55,No optimo,Optimo,No optimo,No optimo,255,low
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.6,38,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,55,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+8.6,55,No optimo,Optimo,No optimo,No optimo,255,low
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.6,38,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,55,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.6,38,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,55,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,Optimo,No optimo,No optimo,255,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+6.5,40,Optimo,No optimo,No optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.8,43,Optimo,No optimo,Optimo,No optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,55,No optimo,No optimo,No optimo,Optimo,255,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,50,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,40,Optimo,No optimo,Optimo,Optimo,255,high
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,Optimo,No optimo,No optimo,255,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+6.5,40,Optimo,No optimo,No optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.8,43,Optimo,No optimo,Optimo,No optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,55,No optimo,No optimo,No optimo,Optimo,255,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,50,Optimo,No optimo,Optimo,No optimo,246,low
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,35,No optimo,Optimo,Optimo,Optimo,255,high
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,50,No optimo,No optimo,Optimo,No optimo,255,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+8.6,55,No optimo,Optimo,No optimo,No optimo,255,low
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+7.4,90,Optimo,No optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+6.6,40,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+6.6,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,Optimo,Optimo,Optimo,245,low
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+6.6,40,Optimo,No optimo,No optimo,No optimo,255,medium
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+6.5,40,Optimo,No optimo,No optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.8,43,Optimo,No optimo,Optimo,No optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,55,No optimo,No optimo,No optimo,Optimo,255,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+6.6,40,Optimo,Optimo,Optimo,Optimo,255,high
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,50,Optimo,No optimo,Optimo,No optimo,246,low
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,No optimo,No optimo,Optimo,No optimo,250,medium
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+6.5,40,No optimo,No optimo,Optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.7,41,Optimo,No optimo,No optimo,No optimo,247,medium
+6.7,50,Optimo,Optimo,Optimo,No optimo,245,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+8.6,55,No optimo,Optimo,No optimo,No optimo,255,low
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,No optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.8,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,45,No optimo,No optimo,No optimo,Optimo,250,medium
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,Optimo,Optimo,Optimo,255,high
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+4.5,60,No optimo,Optimo,Optimo,Optimo,250,low
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,45,Optimo,Optimo,Optimo,No optimo,245,medium
+5.6,50,No optimo,Optimo,Optimo,Optimo,255,low
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.6,45,Optimo,No optimo,No optimo,Optimo,255,medium
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,Optimo,Optimo,Optimo,No optimo,255,high
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.5,38,Optimo,No optimo,Optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,Optimo,No optimo,Optimo,Optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.5,40,Optimo,No optimo,No optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.8,43,Optimo,No optimo,Optimo,No optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,55,No optimo,No optimo,No optimo,Optimo,255,low
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,45,Optimo,No optimo,No optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,245,medium
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.6,43,No optimo,No optimo,No optimo,Optimo,250,medium
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,No optimo,No optimo,No optimo,Optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+6.8,45,No optimo,Optimo,Optimo,Optimo,255,high
+6.5,38,Optimo,No optimo,No optimo,No optimo,255,medium
+4.7,38,Optimo,No optimo,Optimo,No optimo,255,low
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+9.0,43,Optimo,No optimo,Optimo,Optimo,250,low
+6.8,40,Optimo,No optimo,Optimo,No optimo,245,medium
+6.6,45,No optimo,Optimo,Optimo,Optimo,250,high
+6.5,36,No optimo,No optimo,Optimo,No optimo,255,medium
+4.5,38,No optimo,Optimo,Optimo,Optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,Optimo,245,high
+6.5,35,Optimo,No optimo,Optimo,No optimo,246,medium
+6.8,36,No optimo,Optimo,Optimo,No optimo,253,high
+8.5,70,No optimo,No optimo,No optimo,No optimo,246,low
+6.8,34,No optimo,No optimo,No optimo,Optimo,240,medium
+6.5,37,No optimo,Optimo,Optimo,Optimo,245,low
+6.6,37,Optimo,No optimo,Optimo,No optimo,255,high
+6.8,45,No optimo,Optimo,No optimo,No optimo,240,medium
+7.4,65,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,41,No optimo,No optimo,Optimo,No optimo,255,medium
+6.5,38,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+3.0,40,Optimo,No optimo,No optimo,No optimo,255,low
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,50,No optimo,No optimo,No optimo,No optimo,255,low
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+6.6,40,Optimo,No optimo,No optimo,No optimo,255,medium
+9.0,43,Optimo,Optimo,Optimo,Optimo,248,low
+6.8,40,Optimo,Optimo,Optimo,Optimo,255,high
+6.6,50,No optimo,No optimo,No optimo,Optimo,250,low
+6.5,36,No optimo,No optimo,No optimo,No optimo,247,medium
+6.6,38,No optimo,No optimo,No optimo,No optimo,255,medium
+6.8,45,Optimo,Optimo,Optimo,No optimo,245,high
+9.5,34,Optimo,Optimo,No optimo,Optimo,255,low
+6.5,37,No optimo,No optimo,No optimo,No optimo,255,medium
+6.6,37,Optimo,Optimo,Optimo,Optimo,255,high
+5.5,45,Optimo,No optimo,Optimo,Optimo,250,low
+6.5,40,Optimo,No optimo,No optimo,No optimo,250,medium
+8.1,66,Optimo,No optimo,Optimo,Optimo,255,low
+6.7,45,Optimo,Optimo,No optimo,No optimo,247,medium
+6.7,38,Optimo,No optimo,Optimo,No optimo,255,high
+3.0,40,Optimo,Optimo,Optimo,Optimo,255,low
+6.8,43,Optimo,No optimo,Optimo,No optimo,250,high
+8.6,55,No optimo,Optimo,Optimo,Optimo,255,low
